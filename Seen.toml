@@ -2,11 +2,12 @@ manifest-version = 1
 
 [project]
 name = "seen_hot_reload"
-version = "0.1.0"
+version = "0.1.1"
 language = "en"
 description = "Load, reload and call into shared modules at run time"
 modules = [
-    "src/hotreload.seen"
+    "src/hotreload.seen",
+    "src/watch.seen"
 ]
 license = "Apache-2.0"
 repository = "https://github.com/SeenLang/seen-hot-reload"
